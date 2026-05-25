@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-openai
+langchain-community
+langchain-postgres
+psycopg[binary]
+pgvector
+python-dotenv
+tiktoken

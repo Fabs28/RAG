@@ -1,0 +1,5 @@
+LangChain is a framework for building applications powered by large language models.
+
+PGVector enables vector similarity search inside PostgreSQL databases.
+
+Retrieval-Augmented Generation combines retrieval systems with language models to generate accurate answers.
